@@ -101,7 +101,13 @@ services:
         tag: "agenda"
         keywords: "emploi du temps et agenda"
         url: "https://genda.dera.page/"
-
+        
+      - name: "Signal"
+        subtitle: "Suivez en direct qui manipule les téléspectateurs"
+        tag: "signal"
+        keywords: "tv medias cnews lci bfmt franceinfo manipulation"
+        url: "https://signal.dera.page/"
+        
       - name: "Outline"
         logo: "assets/outline.svg"
         subtitle: "Partagez et éditez des documents à plusieurs"
