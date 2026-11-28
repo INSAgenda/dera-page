@@ -149,6 +149,13 @@ services:
         keywords: "star-history, github, repository, recommendation"
         url: "https://star-history.dera.page/"
 
+      - name: "Cookidont"
+        logo: "assets/cookidont.svg"
+        subtitle: "Explorez un catalogue de recettes pour robot cuiseur"
+        tag: "recettes"
+        keywords: "cuisine recettes thermomix cookidoo cookomix"
+        url: "https://cookidont.dera.page/"
+
   - name: "Social"
     icon: "fas fa-users"
     items:
