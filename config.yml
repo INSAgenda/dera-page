@@ -147,7 +147,7 @@ services:
         subtitle: "Better Github Star History charts, and repository recommendation engine"
         tag: "simrepo"
         keywords: "star-history, github, repository, recommendation"
-        url: "https://star-history.dera.page/"
+        url: "https://simrepo.dera.page/"
 
       - name: "Cookidont"
         logo: "assets/cookidont.svg"
