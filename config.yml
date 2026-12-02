@@ -103,6 +103,7 @@ services:
         url: "https://genda.dera.page/"
         
       - name: "Signal"
+        logo: "assets/signal.ico"
         subtitle: "Suivez en direct qui manipule les téléspectateurs"
         tag: "signal"
         keywords: "tv medias cnews lci bfmt franceinfo manipulation"
