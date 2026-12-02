@@ -137,6 +137,7 @@ services:
         url: "https://pdf.dera.page/"
 
       - name: "Calendrier Républicain"
+        logo: "assets/calendrier.svg"
         subtitle: "Le meilleur calendrier républicain avec heures décimales"
         tag: "calendrier"
         keywords: "calendrier républicain, calendrier révolutionnaire, calendrier français"
