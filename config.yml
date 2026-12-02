@@ -3,13 +3,13 @@
 # See https://fontawesome.com/v5/search for icons options
 # See https://github.com/bastienwirtz/homer/blob/main/docs/configuration.md for documentation
 
-title: "Bienvenue sur dera.page"
-subtitle: "Liste des services"
+title: "Welcome to dera.page"
+subtitle: "Service directory"
 documentTitle: "dera.page"
 # logo: "assets/logo.png"
 
 header: true
-footer: '<p>Créé par <a href="https://alix.anneraud.fr">Alix</a>, <a href="https://github.com/DimitriTimoz">Dimitri</a> et <a href="https://github.com/Mubelotix">Simon</a></p>' # set false if you want to hide it.
+footer: '<p>Created by <a href="https://alix.anneraud.fr">Alix</a>, <a href="https://github.com/DimitriTimoz">Dimitri</a> and <a href="https://github.com/Mubelotix">Simon</a></p>' # set false if you want to hide it.
 
 columns: "auto" # "auto" or number (must be a factor of 12: 1, 2, 3, 4, 6, 12)
 connectivityCheck: false
@@ -56,22 +56,25 @@ colors:
 
 message:
   style: "is-info"
-  title: "Rejoignez-nous !"
+  title: "Join us!"
   icon: "far fa-lightbulb"
   content: |
-    Vous aimez créer et héberger des services ? Nous pouvons vous aider et soutenir ! Voici les outils que nous pouvons mettre à votre disposition :
+    Do you enjoy building and hosting services? We can help! Here’s what we can offer:
     <ul>
-        <li>- Sous-domaine</li>
-        <li>- Authentification</li>
-        <li>- Envoi d'emails</li>
-        <li>- Hébergement</li>
+        <li>- A subdomain</li>
+        <li>- Authentication</li>
+        <li>- Email delivery</li>
+        <li>- Hosting</li>
         <li>- Analytics (Umami)</li>
-        <li>- Mise en avant</li>
+        <li>- A featured listing</li>
     </ul>
     <br/>
-    Nous sommes un groupe d'individus totalement indépendants. Si vous avez des questions, n'hésitez pas à nous contacter !
+    We’re an independent group. Feel free to get in touch if you have any questions!
 
 links:
+  - name: "Français"
+    icon: "fas fa-language"
+    url: "#fr"
   - name: "GitHub"
     icon: "fab fa-github"
     url: "https://github.com/INSAgenda"
@@ -92,70 +95,70 @@ links:
     url: "https://blog.dera.page/"
 
 services:
-  - name: "Outils"
+  - name: "Tools"
     icon: "fas fa-tools"
     items:
       - name: "Genda"
         logo: "assets/insagenda.svg"
-        subtitle: "Consultez votre emploi du temps et celui de vos amis"
+        subtitle: "Check your timetable and your friends’ timetables"
         tag: "agenda"
-        keywords: "emploi du temps et agenda"
+        keywords: "schedule timetable planner calendar"
         url: "https://genda.dera.page/"
         
       - name: "Signal"
         logo: "assets/signal.ico"
-        subtitle: "Suivez en direct qui manipule les téléspectateurs"
+        subtitle: "See who’s misleading TV viewers in real time"
         tag: "signal"
-        keywords: "tv medias cnews lci bfmt franceinfo manipulation"
+        keywords: "tv media cnews lci bfmt franceinfo manipulation"
         url: "https://signal.dera.page/"
         
       - name: "Outline"
         logo: "assets/outline.svg"
-        subtitle: "Partagez et éditez des documents à plusieurs"
+        subtitle: "Share and edit documents together"
         tag: "outline"
         keywords: "documents docs outline markdown latex"
         url: "https://docs.dera.page/"
 
       - name: "Excalidraw"
         logo: "assets/excalidraw.svg"
-        subtitle: "Dessinez, collaborez et visualisez vos idées facilement"
+        subtitle: "Sketch, collaborate, and visualize your ideas"
         tag: "excalidraw"
-        keywords: "dessin collaboratif mindmap schéma croquis whiteboard"
+        keywords: "collaborative drawing mind map diagram sketch whiteboard"
         url: "https://paint.dera.page/"
 
       - name: "n8n"
         logo: "assets/n8n.svg"
-        subtitle: "Automatisez vos tâches et connectez vos services sans code"
+        subtitle: "Automate tasks and connect your services without writing code"
         tag: "n8n"
-        keywords: "automatisation workflow no-code intégration api"
+        keywords: "automation workflow no-code integration api"
         url: "https://n8n.dera.page/"
 
       - name: "Bento PDF"
         logo: "assets/bento.svg"
-        subtitle: "Gérez et organisez vos fichiers PDF facilement"
+        subtitle: "Easily manage and organize your PDF files"
         tag: "bento"
-        keywords: "pdf gestion organisation annotation"
+        keywords: "pdf management organization annotation"
         url: "https://pdf.dera.page/"
 
-      - name: "Calendrier Républicain"
+      - name: "French Republican Calendar"
         logo: "assets/calendrier.svg"
-        subtitle: "Le meilleur calendrier républicain avec heures décimales"
-        tag: "calendrier"
-        keywords: "calendrier républicain, calendrier révolutionnaire, calendrier français"
+        subtitle: "The French Republican calendar with decimal time"
+        tag: "calendar"
+        keywords: "french republican calendar revolutionary calendar decimal time calendrier républicain"
         url: "https://calendrier.dera.page/"
 
       - name: "SimRepo"
         logo: "assets/simrepo.svg"
-        subtitle: "Better Github Star History charts, and repository recommendation engine"
+        subtitle: "Better GitHub star history charts and repository recommendations"
         tag: "simrepo"
-        keywords: "star-history, github, repository, recommendation"
+        keywords: "star-history github repository recommendation"
         url: "https://simrepo.dera.page/"
 
       - name: "Cookidont"
         logo: "assets/cookidont.svg"
-        subtitle: "Explorez un catalogue de recettes pour robot cuiseur"
-        tag: "recettes"
-        keywords: "cuisine recettes thermomix cookidoo cookomix"
+        subtitle: "Browse recipes for your cooking appliance"
+        tag: "recipes"
+        keywords: "cooking recipes thermomix cookidoo cookomix"
         url: "https://cookidont.dera.page/"
 
   - name: "Social"
@@ -163,28 +166,28 @@ services:
     items:
       - name: "Matrix"
         logo: "assets/matrix.svg"
-        subtitle: "Discutez avec les autres étudiants"
+        subtitle: "Chat with other students"
         tag: "matrix"
-        keywords: "chat et messagerie instantanée"
+        keywords: "chat instant messaging"
         url: "https://matrix.dera.page/"
 
       - name: "Stotra"
         logo: "assets/stotra.svg"
-        subtitle: "Classez-vous face aux autres étudiants dans ce simulateur d'investissement basé sur les cours réels de la bourse"
-        tag: "bourse"
-        keywords: "bourse et investissement"
+        subtitle: "Compete with other students in an investing simulator powered by real stock prices"
+        tag: "stocks"
+        keywords: "stock market investing"
         url: "https://stotra.dera.page/leaderboard"
 
-      - name: "Pixel War (terminé)"
+      - name: "Pixel War (ended)"
         logo: "assets/pixelwar.ico"
-        subtitle: "Participez à pixel war 2024 pour les 3A !"
+        subtitle: "The 2024 Pixel War for third-year students"
         tag: "pixelwar"
-        keywords: "jeu et pixel art"
+        keywords: "game pixel art"
         url: "https://pixelwar.dera.page/"
 
       - name: "Wakapi"
         logo: "assets/wakapi.svg"
-        subtitle: "Comptez et comparez votre activité de code avec vos amis"
+        subtitle: "Track your coding activity and compare it with your friends’"
         tag: "wakapi"
-        keywords: "statistiques codage social classement temps de code"
+        keywords: "coding activity stats leaderboard time tracking"
         url: "https://wakapi.dera.page/"

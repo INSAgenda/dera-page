@@ -1,0 +1,1 @@
+- Keep the English (`config.yml`) and French (`fr.yml`) versions in sync, and fix any discrepancies you find.
