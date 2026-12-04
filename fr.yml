@@ -71,9 +71,9 @@ services:
 
       - name: "Excalidraw"
         logo: "assets/excalidraw.svg"
-        subtitle: "Dessinez, collaborez et visualisez vos idées facilement"
+        subtitle: "Dessinez vos idées et créez des schémas sur un tableau blanc"
         tag: "excalidraw"
-        keywords: "dessin collaboratif mindmap schéma croquis whiteboard"
+        keywords: "dessin tableau blanc carte mentale schéma croquis"
         url: "https://paint.dera.page/"
 
       - name: "n8n"
@@ -120,6 +120,13 @@ services:
         tag: "matrix"
         keywords: "chat et messagerie instantanée"
         url: "https://matrix.dera.page/"
+
+      - name: "MiroTalk"
+        icon: "fas fa-video"
+        subtitle: "Passez des appels vidéo et partagez votre écran"
+        tag: "meet"
+        keywords: "visioconférence appel vidéo réunion partage écran"
+        url: "https://meet.dera.page/"
 
       - name: "Stotra"
         logo: "assets/stotra.svg"
